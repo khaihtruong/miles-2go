@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/khaitruong/Documents/GitHub/miles-2go/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin23-g++-14  -I/Users/khaitruong/Documents/GitHub/miles-2go/include -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/miles2go_cli.dir/src/main.cpp.o -c /Users/khaitruong/Documents/GitHub/miles-2go/src/main.cpp",
+  "file": "/Users/khaitruong/Documents/GitHub/miles-2go/src/main.cpp",
+  "output": "CMakeFiles/miles2go_cli.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/khaitruong/Documents/GitHub/miles-2go/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin23-g++-14  -I/Users/khaitruong/Documents/GitHub/miles-2go/include -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/miles2go_cli.dir/src/fit_processor.cpp.o -c /Users/khaitruong/Documents/GitHub/miles-2go/src/fit_processor.cpp",
+  "file": "/Users/khaitruong/Documents/GitHub/miles-2go/src/fit_processor.cpp",
+  "output": "CMakeFiles/miles2go_cli.dir/src/fit_processor.cpp.o"
+},
+{
+  "directory": "/Users/khaitruong/Documents/GitHub/miles-2go/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin23-g++-14 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I/Users/khaitruong/Documents/GitHub/miles-2go/include -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtSql.framework/Headers -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/miles2go_gui.dir/src/gui_main.cpp.o -c /Users/khaitruong/Documents/GitHub/miles-2go/src/gui_main.cpp",
+  "file": "/Users/khaitruong/Documents/GitHub/miles-2go/src/gui_main.cpp",
+  "output": "CMakeFiles/miles2go_gui.dir/src/gui_main.cpp.o"
+},
+{
+  "directory": "/Users/khaitruong/Documents/GitHub/miles-2go/build",
+  "command": "/opt/homebrew/bin/aarch64-apple-darwin23-g++-14 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -I/Users/khaitruong/Documents/GitHub/miles-2go/include -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -isystem /opt/homebrew/lib/QtSql.framework/Headers -g -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/miles2go_gui.dir/src/fit_processor.cpp.o -c /Users/khaitruong/Documents/GitHub/miles-2go/src/fit_processor.cpp",
+  "file": "/Users/khaitruong/Documents/GitHub/miles-2go/src/fit_processor.cpp",
+  "output": "CMakeFiles/miles2go_gui.dir/src/fit_processor.cpp.o"
+}
+]

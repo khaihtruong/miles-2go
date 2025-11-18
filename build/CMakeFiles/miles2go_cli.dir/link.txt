@@ -1,0 +1,1 @@
+/opt/homebrew/bin/aarch64-apple-darwin23-g++-14 -g -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/miles2go_cli.dir/src/main.cpp.o CMakeFiles/miles2go_cli.dir/src/fit_processor.cpp.o -o miles2go_cli

@@ -1,0 +1,4 @@
+/Users/khaitruong/Documents/GitHub/miles-2go/build/CMakeFiles/miles2go_cli.dir
+/Users/khaitruong/Documents/GitHub/miles-2go/build/CMakeFiles/miles2go_gui.dir
+/Users/khaitruong/Documents/GitHub/miles-2go/build/CMakeFiles/edit_cache.dir
+/Users/khaitruong/Documents/GitHub/miles-2go/build/CMakeFiles/rebuild_cache.dir
